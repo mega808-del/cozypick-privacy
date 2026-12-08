@@ -17,15 +17,15 @@ Google Play에 올리는 앱에 붙일 **개인정보처리방침(Privacy Policy
 ```js
 const CONFIG = {
   brand: "CozyPick",
-  contactEmail: "mega808@naver.com",   // ★ 나중에 Play 전용 Gmail을 만들면 이 한 줄만 바꾸면 됩니다
+  contactEmail: "mega70707@gmail.com",   // ★ 연락 이메일 — 다른 주소로 바꾸려면 이 한 줄만
   effectiveDate: "2026-12-08",        // 시행일 (방침을 고친 날)
   apps: [ "PocketBuddy", "EchoRead", ... ],  // 이 방침이 적용되는 앱 목록
   thirdParty: "no"                    // 광고·분석 SDK를 넣으면 "yes"
 };
 ```
 
-`contactEmail`은 현재 **mega808@naver.com** 으로 설정되어 있습니다. 이 값 하나로 페이지의 모든 문의 표시와 `mailto:` 링크가 함께 바뀝니다.
-**Play 스토어 심사에서는 이 이메일로 실제 연락이 되어야 하므로, 반드시 받는 주소여야 합니다.** 나중에 Play 전용 Gmail을 새로 만들면 `contactEmail` 한 줄만 바꾸고 다시 올리면 됩니다.
+`contactEmail`은 현재 **mega70707@gmail.com** 으로 설정되어 있습니다. 이 값 하나로 페이지의 모든 문의 표시와 `mailto:` 링크가 함께 바뀝니다.
+**Play 스토어 심사에서는 이 이메일로 실제 연락이 되어야 하므로, 반드시 받는 주소여야 합니다.** 나중에 주소를 바꾸려면 `contactEmail` 한 줄만 고치고 다시 올리면 됩니다.
 
 ### 앱 목록 바꾸기
 
