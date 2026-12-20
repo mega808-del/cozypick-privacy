@@ -504,16 +504,16 @@
       <table>
         <caption>선택 권한과 쓰임</caption>
         <thead>
-          <tr><th scope="col">권한</th><th scope="col">쓰는 앱 예시</th><th scope="col">무엇에 쓰나</th></tr>
+          <tr><th scope="col">권한</th><th scope="col">적용 기능</th><th scope="col">무엇에 쓰나</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">카메라</th><td>PocketBuddy</td><td>사진을 찍어 기기에 저장할 때. 사진은 외부로 전송되지 않습니다.</td></tr>
-          <tr><th scope="row">마이크</th><td>EchoRead</td><td>영어 발음을 녹음해 기기 안에서 비교할 때. 녹음 파일은 기기에만 저장됩니다.</td></tr>
-          <tr><th scope="row">사진·파일</th><td>내보내기 기능이 있는 앱</td><td>만든 결과(이미지, JSON 등)를 기기에 저장하거나 공유할 때</td></tr>
-          <tr><th scope="row">알림</th><td>학습·기록 알림이 있는 앱</td><td>정해진 시간에 알려 줄 때. 알림 권한이 없어도 앱은 정상 동작합니다.</td></tr>
-          <tr><th scope="row">진동<br>(VIBRATE)</th><td>눈치 0.3초 한폰 결투</td><td>진짜 신호가 왔을 때 손끝으로 알려 줄 때. 설치할 때 자동으로 허용되는 일반 권한이며, 앱 설정에서 끌 수 있습니다.</td></tr>
-          <tr><th scope="row">알림 접근<br>(Notification Listener)</th><td>알림금고</td><td>기기에 도착한 알림을 읽어 기기 안에만 저장하고 카드 지출을 정리할 때. 읽은 내용은 외부로 전송되지 않습니다.</td></tr>
-          <tr><th scope="row">방해 금지 접근<br>(ACCESS_NOTIFICATION_POLICY)</th><td>알림금고</td><td>설정 화면에서 휴대폰의 소리·진동·무음 모드를 전환할 때만 사용. 이 권한으로 읽은 내용은 없으며 외부로 전송되지 않습니다.</td></tr>
+          <tr><th scope="row">카메라</th><td>사진 촬영·기록 기능</td><td>사진을 찍어 기기에 저장할 때. 사진은 외부로 전송되지 않습니다.</td></tr>
+          <tr><th scope="row">마이크</th><td>발음 비교·녹음 기능</td><td>발음을 녹음해 기기 안에서 비교할 때. 녹음 파일은 기기에만 저장됩니다.</td></tr>
+          <tr><th scope="row">사진·파일</th><td>내보내기·저장 기능</td><td>만든 결과(이미지, JSON 등)를 기기에 저장하거나 공유할 때</td></tr>
+          <tr><th scope="row">알림</th><td>정해진 시간 알림 기능</td><td>정해진 시간에 알려 줄 때. 알림 권한이 없어도 앱은 정상 동작합니다.</td></tr>
+          <tr><th scope="row">진동<br>(VIBRATE)</th><td>진동 피드백 기능</td><td>진짜 신호가 왔을 때 손끝으로 알려 줄 때. 설치할 때 자동으로 허용되는 일반 권한이며, 앱 설정에서 끌 수 있습니다.</td></tr>
+          <tr><th scope="row">알림 접근<br>(Notification Listener)</th><td>알림 보관·지출 정리 기능</td><td>기기에 도착한 알림을 읽어 기기 안에만 저장하고 카드 지출을 정리할 때. 읽은 내용은 외부로 전송되지 않습니다.</td></tr>
+          <tr><th scope="row">방해 금지 접근<br>(ACCESS_NOTIFICATION_POLICY)</th><td>소리·진동·무음 모드 전환 기능</td><td>설정 화면에서 휴대폰의 소리·진동·무음 모드를 전환할 때만 사용. 이 권한으로 읽은 내용은 없으며 외부로 전송되지 않습니다.</td></tr>
         </tbody>
       </table>
     </div>
@@ -523,41 +523,41 @@
 
     <details class="fold">
       <summary>
-        <h3>게임 앱의 데이터 처리 — 눈치 0.3초 한폰 결투 (Duel03)</h3>
+        <h3>오프라인 게임·유틸리티·계산 기능의 기기 내 저장</h3>
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
       </summary>
       <div class="fold-body">
-        <p>눈치 0.3초 한폰 결투는 한 폰으로 두 사람이 마주 앉아 즐기는 오프라인 파티 게임입니다. <strong>개인정보를 전혀 수집하지 않으며 인터넷 권한을 사용하지 않습니다.</strong> 게임 설정(테마·판 수·벌칙)과 전적(승수, 가장 빠른 반응, 속임수에 걸린 횟수, 최근 경기)은 <strong>기기 안의 SharedPreferences에만</strong> 저장되고 외부로 전송되지 않습니다. 진동은 게임 중 신호를 알려 주는 데만 쓰고 앱 설정에서 끌 수 있습니다. 앱을 삭제하거나 앱 안의 &lsquo;기록 전체 지우기&rsquo;를 누르면 저장된 전적이 함께 지워집니다.</p>
+        <p>두 사람이 한 폰을 함께 쓰는 오프라인 게임 기능과 날짜 계산·기록 정리 같은 유틸리티·계산 기능은 <strong>개인정보를 전혀 수집하지 않으며 인터넷 권한을 사용하지 않습니다.</strong> 게임 설정(테마·판 수·벌칙)과 전적(승수, 가장 빠른 반응, 속임수에 걸린 횟수, 최근 경기), 계산·정리 기록과 앱 설정은 <strong>기기 안의 저장 공간(SharedPreferences·localStorage)에만</strong> 저장되고 외부로 전송되지 않습니다. 진동은 게임 중 신호를 알려 주는 데만 쓰고 앱 설정에서 끌 수 있습니다. 앱을 삭제하거나 앱 안의 기록 전체 지우기 기능을 이용하면 저장된 기록이 함께 지워집니다.</p>
       </div>
     </details>
 
     <details class="fold">
       <summary>
-        <h3>알림 접근(Notification Listener) 처리 — 알림금고 (NotiVault)</h3>
+        <h3>알림 접근(Notification Listener) 및 방해 금지 접근 처리</h3>
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
       </summary>
       <div class="fold-body">
-        <p>알림금고는 사용자가 휴대폰 설정에서 직접 허용한 <strong>알림 접근(Notification Listener)</strong> 권한으로 기기에 도착한 알림의 제목과 내용을 읽고, 이를 <strong>기기 안의 저장 공간(SQLite)에만</strong> 저장합니다. 카드·은행·간편결제 알림에서 금액과 사용처를 기기 안에서 자동으로 분석해 지출 기록을 만들고 소비 그래프로 보여 줍니다. 이 과정에서 읽은 알림 내용과 지출 기록은 외부 서버로 전송되지 않으며, 알림금고는 인터넷 권한을 사용하지 않습니다. 사용자는 설정에서 수집할 앱을 앱별로 끄거나, 보관 기간을 정해 오래된 기록을 지우거나, 모든 데이터를 삭제할 수 있습니다. 또한 설정 화면에서 휴대폰의 소리·진동·무음 모드를 전환할 때만 <strong>방해 금지 접근(ACCESS_NOTIFICATION_POLICY)</strong> 권한을 사용하며, 이 권한으로 읽은 내용은 없고 어떤 정보도 외부로 전송되지 않습니다.</p>
+        <p>알림 보관·지출 정리 기능은 사용자가 휴대폰 설정에서 직접 허용한 <strong>알림 접근(Notification Listener)</strong> 권한으로 기기에 도착한 알림의 제목과 내용을 읽고, 이를 <strong>기기 안의 저장 공간(SQLite)에만</strong> 저장합니다. 카드·은행·간편결제 알림에서 금액과 사용처를 기기 안에서 자동으로 분석해 지출 기록을 만들고 소비 그래프로 보여 줍니다. 이 과정에서 읽은 알림 내용과 지출 기록은 외부 서버로 전송되지 않으며, 이 기능은 인터넷 권한을 사용하지 않습니다. 사용자는 설정에서 수집할 앱을 앱별로 끄거나, 보관 기간을 정해 오래된 기록을 지우거나, 모든 데이터를 삭제할 수 있습니다. 또한 설정 화면에서 휴대폰의 소리·진동·무음 모드를 전환할 때만 <strong>방해 금지 접근(ACCESS_NOTIFICATION_POLICY)</strong> 권한을 사용하며, 이 권한으로 읽은 내용은 없고 어떤 정보도 외부로 전송되지 않습니다.</p>
       </div>
     </details>
 
     <details class="fold">
       <summary>
-        <h3>연락처 명함 처리 — 연락처QR (QR-cord)</h3>
+        <h3>연락처·명함 QR 생성 및 이미지 내보내기 처리</h3>
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
       </summary>
       <div class="fold-body">
-        <p>연락처QR(QR-cord)은 이름과 휴대폰 번호로 <strong>연락처 QR코드와 명함 이미지를 만드는 오프라인 앱</strong>입니다. 만든 명함, ⭐ 내 기본 명함으로 고정한 명함, 보관함 목록은 <strong>기기 안의 앱 전용 저장 공간에만</strong> 저장되고 외부로 전송되지 않습니다. 이 앱은 카메라·마이크·위치·연락처·저장소 권한을 요청하지 않으며 <strong>인터넷 권한도 사용하지 않습니다</strong>(모든 화면과 QR 생성·이미지·백업 파일 만들기가 기기 안에서 처리됩니다). 연락처 파일(.vcf), 명함 이미지(PNG), JSON 백업 파일을 내보내거나 공유할 때는 <strong>사용자가 고른 앱</strong>(주소록·카카오톡·파일 앱 등)에 그 파일만 넘기고, 운영자는 어떤 내용도 받지 않습니다. 이미지 저장을 선택하면 Android 10 이상에서 사용자가 만든 이미지만 갤러리(Pictures/연락처QR)에 저장됩니다. 앱을 삭제하거나 앱 안의 ‘모든 명함 지우기’를 누르면 저장된 명함도 함께 사라집니다.</p>
+        <p>연락처·명함 QR 생성 기능은 이름과 휴대폰 번호로 <strong>연락처 QR코드와 명함 이미지를 만드는 오프라인 기능</strong>입니다. 만든 명함, ⭐ 내 기본 명함으로 고정한 명함, 보관함 목록은 <strong>기기 안의 앱 전용 저장 공간에만</strong> 저장되고 외부로 전송되지 않습니다. 이 기능은 카메라·마이크·위치·연락처·저장소 권한을 요청하지 않으며 <strong>인터넷 권한도 사용하지 않습니다</strong>(모든 화면과 QR 생성·이미지·백업 파일 만들기가 기기 안에서 처리됩니다). 연락처 파일(.vcf), 명함 이미지(PNG), JSON 백업 파일을 내보내거나 공유할 때는 <strong>사용자가 고른 앱</strong>(주소록·메신저·파일 앱 등)에 그 파일만 넘기고, 운영자는 어떤 내용도 받지 않습니다. 이미지 저장을 선택하면 Android 10 이상에서 사용자가 만든 이미지만 갤러리(Pictures 폴더)에 저장됩니다. 앱을 삭제하거나 앱 안의 모든 명함 지우기 기능을 이용하면 저장된 명함도 함께 사라집니다.</p>
       </div>
     </details>
 
     <details class="fold">
       <summary>
-        <h3>사주 풀이 처리 — 명리안 (Myeonglian)</h3>
+        <h3>운세·사주 등 참고 정보 기능 처리</h3>
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
       </summary>
       <div class="fold-body">
-        <p>명리안(Myeonglian)은 이름·성별·생년월일시로 사주팔자와 만세력, 명리 풀이를 보여 주는 <strong>오프라인 사주풀이 앱</strong>입니다. 사주 계산과 풀이 문장 만들기는 모두 <strong>기기 안에서 처리</strong>되며, 입력한 이름·생년월일시는 <strong>기기 안의 앱 저장 공간(localStorage)에만</strong> 저장되고 외부로 전송되지 않습니다. 이 앱은 <strong>인터넷 권한을 사용하지 않습니다</strong>(화면 파일과 계산 엔진이 앱 안에 들어 있어 인터넷 연결 없이 동작합니다). 앱 설정에는 비밀번호(기본 0101)를 두어 저장된 정보를 보호하며, 설정에서 저장 정보를 삭제하거나 앱을 삭제하면 함께 사라집니다. 앱 안의 개인정보처리방침 링크를 누르면 기본 브라우저로 이 페이지가 열리며, 이때 브라우저가 일반 웹사이트처럼 접속 기록을 남길 수 있을 뿐 앱이 입력 정보를 보내는 것은 아닙니다. 사주·운세 풀이는 전통 명리학 이론을 바탕으로 한 참고·교양 목적의 정보입니다.</p>
+        <p>운세·사주 등 참고 정보 기능은 이름·성별·생년월일시로 사주팔자와 만세력, 명리 풀이를 보여 주는 <strong>오프라인 참고 정보 기능</strong>입니다. 사주 계산과 풀이 문장 만들기는 모두 <strong>기기 안에서 처리</strong>되며, 입력한 이름·생년월일시는 <strong>기기 안의 앱 저장 공간(localStorage)에만</strong> 저장되고 외부로 전송되지 않습니다. 이 기능은 <strong>인터넷 권한을 사용하지 않습니다</strong>(화면 파일과 계산 엔진이 앱 안에 들어 있어 인터넷 연결 없이 동작합니다). 앱 설정의 비밀번호 잠금 기능으로 저장된 정보를 보호할 수 있으며, 설정에서 저장 정보를 삭제하거나 앱을 삭제하면 함께 사라집니다. 앱 안의 개인정보처리방침 링크를 누르면 기본 브라우저로 이 페이지가 열리며, 이때 브라우저가 일반 웹사이트처럼 접속 기록을 남길 수 있을 뿐 앱이 입력 정보를 보내는 것은 아닙니다. 사주·운세 풀이는 전통 명리학 이론을 바탕으로 한 참고·교양 목적의 정보입니다.</p>
       </div>
     </details>
   </section>
@@ -603,7 +603,7 @@
     <h2 id="ko-contact"><span class="n">10</span> 문의</h2>
     <p>이 방침이나 앱의 개인정보 처리에 대해 궁금한 점이 있으면 아래로 알려 주세요. 확인하는 대로 답장드립니다.</p>
     <div class="contact-box">
-      <p class="label">개발자 · 개인정보 문의처 · <span data-brand>CozyPick</span></p>
+      <p class="label">개발자 · 개인정보 보호 담당자 · 개인정보 문의처 · <span data-brand>CozyPick</span></p>
       <p class="mail"><a data-mail href="#" data-email>이메일</a></p>
     </div>
   </section>
@@ -701,16 +701,16 @@
       <table>
         <caption>Optional permissions and what they are for</caption>
         <thead>
-          <tr><th scope="col">Permission</th><th scope="col">Example app</th><th scope="col">What it is used for</th></tr>
+          <tr><th scope="col">Permission</th><th scope="col">Feature</th><th scope="col">What it is used for</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Camera</th><td>PocketBuddy</td><td>Taking a photo to save on your device. The photo is never uploaded.</td></tr>
-          <tr><th scope="row">Microphone</th><td>EchoRead</td><td>Recording your pronunciation so it can be compared on the device. Recordings stay on the phone.</td></tr>
-          <tr><th scope="row">Photos / files</th><td>Apps with an export feature</td><td>Saving or sharing a result (image, JSON file) on your device</td></tr>
-          <tr><th scope="row">Notifications</th><td>Apps with reminders</td><td>Reminding you at a set time. The app works without this permission.</td></tr>
-          <tr><th scope="row">Vibration<br>(VIBRATE)</th><td>눈치 0.3초 한폰 결투</td><td>Saying “go” through the handset during a round. It is a normal permission granted at install time and can be turned off in the app's settings.</td></tr>
-          <tr><th scope="row">Notification access<br>(Notification Listener)</th><td>NotiVault</td><td>Reading notifications that arrive on the device to store them only on the device and organise card spending. What is read is never sent off the device.</td></tr>
-          <tr><th scope="row">Do Not Disturb access<br>(ACCESS_NOTIFICATION_POLICY)</th><td>NotiVault</td><td>Used only to switch the phone's sound, vibrate or silent mode in the app's settings. Nothing is read with this permission and nothing is sent off the device.</td></tr>
+          <tr><th scope="row">Camera</th><td>Photo capture and record feature</td><td>Taking a photo to save on your device. The photo is never uploaded.</td></tr>
+          <tr><th scope="row">Microphone</th><td>Pronunciation recording and comparison feature</td><td>Recording your pronunciation so it can be compared on the device. Recordings stay on the phone.</td></tr>
+          <tr><th scope="row">Photos / files</th><td>Export and save feature</td><td>Saving or sharing a result (image, JSON file) on your device</td></tr>
+          <tr><th scope="row">Notifications</th><td>Scheduled reminder feature</td><td>Reminding you at a set time. The app works without this permission.</td></tr>
+          <tr><th scope="row">Vibration<br>(VIBRATE)</th><td>Vibration feedback feature</td><td>Saying “go” through the handset during a round. It is a normal permission granted at install time and can be turned off in the app's settings.</td></tr>
+          <tr><th scope="row">Notification access<br>(Notification Listener)</th><td>Notification archive and spending organizer feature</td><td>Reading notifications that arrive on the device to store them only on the device and organise card spending. What is read is never sent off the device.</td></tr>
+          <tr><th scope="row">Do Not Disturb access<br>(ACCESS_NOTIFICATION_POLICY)</th><td>Sound, vibrate and silent mode switching feature</td><td>Used only to switch the phone's sound, vibrate or silent mode in the app's settings. Nothing is read with this permission and nothing is sent off the device.</td></tr>
         </tbody>
       </table>
     </div>
@@ -720,41 +720,41 @@
 
     <details class="fold">
       <summary>
-        <h3>Game data handling — 눈치 0.3초 한폰 결투 (Duel03)</h3>
+        <h3>On-device storage for offline game, utility and calculation features</h3>
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
       </summary>
       <div class="fold-body">
-        <p>눈치 0.3초 한폰 결투 is an offline party game for two players sharing one phone. <strong>It collects no personal information and does not use the Internet permission.</strong> Game settings (theme, number of rounds, bet) and records (wins, fastest reaction, number of fake-out traps, recent matches) are stored <strong>only in the device's SharedPreferences</strong> and are never transmitted. Vibration is used only to signal a round and can be turned off in the app's settings. Deleting the app or pressing “기록 전체 지우기” in the app removes the stored records.</p>
+        <p>Offline game features for two people sharing one phone, and utility and calculation features such as date calculations and record keeping, <strong>collect no personal information and do not use the Internet permission.</strong> Game settings (theme, number of rounds, penalty) and records (wins, fastest reaction, number of fake-out traps, recent matches), calculation and record entries and app settings are stored <strong>only in the device's storage (SharedPreferences, localStorage)</strong> and are never transmitted. Vibration is used only to signal a round and can be turned off in the app's settings. Deleting the app or using the clear-all-records option in the app removes the stored records.</p>
       </div>
     </details>
 
     <details class="fold">
       <summary>
-        <h3>Notification Listener processing — NotiVault (알림금고)</h3>
+        <h3>Notification Listener and Do Not Disturb access handling</h3>
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
       </summary>
       <div class="fold-body">
-        <p>NotiVault uses the <strong>Notification Listener</strong> access that you enable yourself in your phone's settings to read the title and content of notifications that arrive on the device. All notification content and the card-spending records parsed from it are stored <strong>only in the device's local storage (SQLite)</strong>. Amounts and merchants are extracted entirely on the device. Nothing read from notifications is transmitted to any server, and NotiVault does not use the Internet permission. You can turn collection off for individual apps, set a retention period to remove old records, or delete all data at any time in the app's settings. It also uses the <strong>Do Not Disturb access (ACCESS_NOTIFICATION_POLICY)</strong> permission only to switch the phone's sound, vibrate or silent mode from the settings screen; it reads nothing with this permission and never transmits anything off the device.</p>
+        <p>The notification archive and spending organizer feature uses the <strong>Notification Listener</strong> access that you enable yourself in your phone's settings to read the title and content of notifications that arrive on the device. All notification content and the card-spending records parsed from it are stored <strong>only in the device's local storage (SQLite)</strong>. Amounts and merchants are extracted entirely on the device. Nothing read from notifications is transmitted to any server, and the feature does not use the Internet permission. You can turn collection off for individual apps, set a retention period to remove old records, or delete all data at any time in the app's settings. It also uses the <strong>Do Not Disturb access (ACCESS_NOTIFICATION_POLICY)</strong> permission only to switch the phone's sound, vibrate or silent mode from the settings screen; it reads nothing with this permission and never transmits anything off the device.</p>
       </div>
     </details>
 
     <details class="fold">
       <summary>
-        <h3>Contact card handling — 연락처QR (QR-cord)</h3>
+        <h3>Contact and name-card QR generation and image export handling</h3>
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
       </summary>
       <div class="fold-body">
-        <p>연락처QR (QR-cord) turns a name and mobile number into a <strong>contact QR code and name-card image</strong>, entirely offline. The cards you make, the card you pin as your own, and your vault list are stored <strong>only in the app's private storage on the device</strong> and are never transmitted. The app requests no camera, microphone, location, contacts or storage permission and <strong>does not use the Internet permission</strong> (every screen, QR generation, image and backup file is processed on the device). When you export or share a contact file (.vcf), a name-card image (PNG) or a JSON backup, only that file is handed to <strong>the app you choose</strong> (Contacts, KakaoTalk, Files and so on); the developer receives nothing. If you choose to save an image, only the image you made is saved to your gallery (Pictures/연락처QR) on Android 10 and later. Uninstalling the app or tapping ‘모든 명함 지우기’ in the app removes the stored cards.</p>
+        <p>The contact and name-card QR generation feature turns a name and mobile number into a <strong>contact QR code and name-card image</strong>, entirely offline. The cards you make, the card you pin as your own, and your vault list are stored <strong>only in the app's private storage on the device</strong> and are never transmitted. The feature requests no camera, microphone, location, contacts or storage permission and <strong>does not use the Internet permission</strong> (every screen, QR generation, image and backup file is processed on the device). When you export or share a contact file (.vcf), a name-card image (PNG) or a JSON backup, only that file is handed to <strong>the app you choose</strong> (Contacts, messenger, Files and so on); the developer receives nothing. If you choose to save an image, only the image you made is saved to your gallery (a folder under Pictures) on Android 10 and later. Uninstalling the app or using the clear-all-cards option in the app removes the stored cards.</p>
       </div>
     </details>
 
     <details class="fold">
       <summary>
-        <h3>Saju reading handling — 명리안 (Myeonglian)</h3>
+        <h3>Fortune-telling and saju reference information handling</h3>
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
       </summary>
       <div class="fold-body">
-        <p>명리안 (Myeonglian) is an <strong>offline saju (Four Pillars of Destiny) reading app</strong> that shows a saju chart, manse calendar and reading from a name, gender and birth date and time. All calculations and reading text are processed <strong>on the device</strong>, and the name and birth date and time you enter are stored <strong>only in the app's local storage on your device</strong> and are never transmitted. The app <strong>does not use the Internet permission</strong> (its screens and calculation engine are bundled inside the app, so it works without an internet connection). A passcode (default 0101) protects saved records in the app's settings; deleting saved records in settings or uninstalling the app removes them. Tapping the privacy policy link in the app opens this page in your default browser; the browser may record ordinary connection data as any website does, but the app does not send your entered information. Saju readings are reference and general-interest information based on traditional myeongri (Korean destiny-analysis) theory.</p>
+        <p>The fortune-telling and saju reference feature is an <strong>offline reference feature</strong> that shows a saju chart, manse calendar and reading from a name, gender and birth date and time. All calculations and reading text are processed <strong>on the device</strong>, and the name and birth date and time you enter are stored <strong>only in the app's local storage on your device</strong> and are never transmitted. The feature <strong>does not use the Internet permission</strong> (its screens and calculation engine are bundled inside the app, so it works without an internet connection). A passcode lock in the app's settings protects saved records; deleting saved records in settings or uninstalling the app removes them. Tapping the privacy policy link in the app opens this page in your default browser; the browser may record ordinary connection data as any website does, but the app does not send your entered information. Saju readings are reference and general-interest information based on traditional myeongri (Korean destiny-analysis) theory.</p>
       </div>
     </details>
   </section>
@@ -800,7 +800,7 @@
     <h2 id="en-contact"><span class="n">10</span> Contact</h2>
     <p>If you have any question about this policy or how an app handles personal information, please write to us. We will reply as soon as we can.</p>
     <div class="contact-box">
-      <p class="label">Developer · Privacy contact · <span data-brand>CozyPick</span></p>
+      <p class="label">Developer · Privacy contact and officer · <span data-brand>CozyPick</span></p>
       <p class="mail"><a data-mail href="#" data-email>Email</a></p>
     </div>
   </section>
