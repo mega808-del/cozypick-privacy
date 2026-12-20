@@ -508,6 +508,7 @@
         </thead>
         <tbody>
           <tr><th scope="row">카메라</th><td>사진 촬영·기록 기능</td><td>사진을 찍어 기기에 저장할 때. 사진은 외부로 전송되지 않습니다.</td></tr>
+          <tr><th scope="row">카메라<br>(CAMERA)</th><td>QR·바코드 스캔 기능</td><td>QR·바코드 스캔 전용으로만 사용합니다. 촬영한 영상·사진은 서버로 전송하거나 외부에 저장하지 않으며 기기 안에서 즉시 인식한 뒤 폐기합니다.</td></tr>
           <tr><th scope="row">마이크</th><td>발음 비교·녹음 기능</td><td>발음을 녹음해 기기 안에서 비교할 때. 녹음 파일은 기기에만 저장됩니다.</td></tr>
           <tr><th scope="row">사진·파일</th><td>내보내기·저장 기능</td><td>만든 결과(이미지, JSON 등)를 기기에 저장하거나 공유할 때</td></tr>
           <tr><th scope="row">알림</th><td>정해진 시간 알림 기능</td><td>정해진 시간에 알려 줄 때. 알림 권한이 없어도 앱은 정상 동작합니다.</td></tr>
@@ -548,6 +549,16 @@
       </summary>
       <div class="fold-body">
         <p>연락처·명함 QR 생성 기능은 이름과 휴대폰 번호로 <strong>연락처 QR코드와 명함 이미지를 만드는 오프라인 기능</strong>입니다. 만든 명함, ⭐ 내 기본 명함으로 고정한 명함, 보관함 목록은 <strong>기기 안의 앱 전용 저장 공간에만</strong> 저장되고 외부로 전송되지 않습니다. 이 기능은 카메라·마이크·위치·연락처·저장소 권한을 요청하지 않으며 <strong>인터넷 권한도 사용하지 않습니다</strong>(모든 화면과 QR 생성·이미지·백업 파일 만들기가 기기 안에서 처리됩니다). 연락처 파일(.vcf), 명함 이미지(PNG), JSON 백업 파일을 내보내거나 공유할 때는 <strong>사용자가 고른 앱</strong>(주소록·메신저·파일 앱 등)에 그 파일만 넘기고, 운영자는 어떤 내용도 받지 않습니다. 이미지 저장을 선택하면 Android 10 이상에서 사용자가 만든 이미지만 갤러리(Pictures 폴더)에 저장됩니다. 앱을 삭제하거나 앱 안의 모든 명함 지우기 기능을 이용하면 저장된 명함도 함께 사라집니다.</p>
+      </div>
+    </details>
+
+    <details class="fold">
+      <summary>
+        <h3>QR·바코드 스캔 기능의 카메라 권한(CAMERA) 처리</h3>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+      </summary>
+      <div class="fold-body">
+        <p>QR·바코드 스캔 기능은 출입·이용 확인에 쓰이는 QR 코드와 바코드를 <strong>카메라로 비춰 읽는 오프라인 기능</strong>입니다. 카메라 권한(<strong>CAMERA</strong>)은 <strong>QR·바코드 스캔 전용</strong>으로만 사용하며, 카메라 화면의 영상과 촬영한 사진은 <strong>서버로 전송하거나 외부에 저장하지 않고 기기 안에서 즉시 인식한 뒤 폐기</strong>합니다. 갤러리에서 고른 사진 역시 기기 안에서만 인식되고 외부로 전송되지 않습니다. 스캔해서 저장한 코드 이름·내용·메모는 <strong>기기 안의 앱 저장 공간에만</strong> 보관되며, 이 기능은 <strong>인터넷 권한을 사용하지 않습니다</strong>. 카메라 권한을 허용하지 않아도 직접 입력·갤러리 선택 등 나머지 기능은 그대로 쓸 수 있습니다. 앱 설정에서 저장한 코드를 지우거나 앱을 삭제하면 함께 사라집니다.</p>
       </div>
     </details>
 
@@ -705,6 +716,7 @@
         </thead>
         <tbody>
           <tr><th scope="row">Camera</th><td>Photo capture and record feature</td><td>Taking a photo to save on your device. The photo is never uploaded.</td></tr>
+          <tr><th scope="row">Camera<br>(CAMERA)</th><td>QR and barcode scanning feature</td><td>Used only for scanning QR codes and barcodes. Camera video and photos are never sent to a server or stored externally; they are recognized on the device and discarded immediately.</td></tr>
           <tr><th scope="row">Microphone</th><td>Pronunciation recording and comparison feature</td><td>Recording your pronunciation so it can be compared on the device. Recordings stay on the phone.</td></tr>
           <tr><th scope="row">Photos / files</th><td>Export and save feature</td><td>Saving or sharing a result (image, JSON file) on your device</td></tr>
           <tr><th scope="row">Notifications</th><td>Scheduled reminder feature</td><td>Reminding you at a set time. The app works without this permission.</td></tr>
@@ -745,6 +757,16 @@
       </summary>
       <div class="fold-body">
         <p>The contact and name-card QR generation feature turns a name and mobile number into a <strong>contact QR code and name-card image</strong>, entirely offline. The cards you make, the card you pin as your own, and your vault list are stored <strong>only in the app's private storage on the device</strong> and are never transmitted. The feature requests no camera, microphone, location, contacts or storage permission and <strong>does not use the Internet permission</strong> (every screen, QR generation, image and backup file is processed on the device). When you export or share a contact file (.vcf), a name-card image (PNG) or a JSON backup, only that file is handed to <strong>the app you choose</strong> (Contacts, messenger, Files and so on); the developer receives nothing. If you choose to save an image, only the image you made is saved to your gallery (a folder under Pictures) on Android 10 and later. Uninstalling the app or using the clear-all-cards option in the app removes the stored cards.</p>
+      </div>
+    </details>
+
+    <details class="fold">
+      <summary>
+        <h3>Camera permission (CAMERA) for the QR and barcode scanning feature</h3>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+      </summary>
+      <div class="fold-body">
+        <p>The QR and barcode scanning feature is an <strong>offline feature that reads QR codes and barcodes used for entry and verification by pointing the camera at them</strong>. The camera permission (<strong>CAMERA</strong>) is used <strong>only for scanning QR codes and barcodes</strong>: camera video and captured photos are <strong>never transmitted to a server or stored externally — they are recognized on the device and discarded immediately</strong>. Photos chosen from the gallery are also processed only on the device and never transmitted. The code name, content and memo you save after scanning are kept <strong>only in the app's storage on the device</strong>, and this feature <strong>does not use the Internet permission</strong>. If you decline the camera permission, the rest of the app (manual entry, gallery selection and so on) still works. Clearing saved codes in the app's settings or uninstalling the app removes them.</p>
       </div>
     </details>
 
