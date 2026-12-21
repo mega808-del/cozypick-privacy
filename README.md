@@ -53,8 +53,8 @@ const CONFIG = {
 
 ## 2. 이미 올라가 있는 곳 (GitHub Pages)
 
-- 저장소: https://github.com/mega808-del/cozypick-privacy
-- 공개 주소: https://mega808-del.github.io/cozypick-privacy/
+- 저장소: https://github.com/cozypick804/cozypick-privacy (공식) · https://github.com/mega808-del/cozypick-privacy (이전 사본)
+- 공개 주소(공식): https://cozypick804.github.io/cozypick-privacy/
 
 고칠 내용이 있으면 저장소의 `index.html`을 직접 고치거나(웹에서 편집 가능) 새 파일을 올리면 1~2분 뒤 주소에 반영됩니다.
 
@@ -116,7 +116,7 @@ const CONFIG = {
 | 아동 개인정보 | 6번 섹션 — 만 14세 미만 주 대상 아님, 아동 포함 미수집 |
 | 계정 삭제 요건 | 앱에 계정 생성·로그인이 없어 해당 없음(요약 카드·7번 섹션에 명시) |
 | 시행일·개정 안내 | 머리말 `시행일 2026-12-20 · 최종 개정 2026-12-20`, 9번 섹션 |
-| 활성·공개·비로그인·비지오펜싱·비PDF·수정 불가 웹페이지 | GitHub Pages 공개 HTML (`https://mega808-del.github.io/cozypick-privacy/`), 로그인 없음 |
+| 활성·공개·비로그인·비지오펜싱·비PDF·수정 불가 웹페이지 | GitHub Pages 공개 HTML (`https://cozypick804.github.io/cozypick-privacy/`), 로그인 없음 |
 
 ---
 
