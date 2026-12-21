@@ -423,7 +423,7 @@
 
   <section aria-labelledby="ko-sum">
     <h2 id="ko-sum"><span class="n">요약</span> 한눈에 보기</h2>
-    <p class="lead-line">이 앱들은 개인정보를 수집하지 않습니다. 만든 데이터는 사용자의 기기 안에만 남습니다.</p>
+    <p class="lead-line">이 앱들은 개인정보를 수집하지 않습니다. 만든 데이터는 사용자의 기기 안에서 처리됩니다. <a href="#ko-date-calculator">올인원 날짜 계산기의 시스템 백업과 파일 내보내기</a>는 아래 별도 안내를 확인해 주세요.</p>
     <div class="cards">
       <div class="card">
         <span class="t">회원가입·로그인 없음</span>
@@ -528,9 +528,16 @@
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
       </summary>
       <div class="fold-body">
-        <p>두 사람이 한 폰을 함께 쓰는 오프라인 게임 기능과 날짜 계산·기록 정리 같은 유틸리티·계산 기능은 <strong>개인정보를 전혀 수집하지 않으며 인터넷 권한을 사용하지 않습니다.</strong> 게임 설정(테마·판 수·벌칙)과 전적(승수, 가장 빠른 반응, 속임수에 걸린 횟수, 최근 경기), 계산·정리 기록과 앱 설정은 <strong>기기 안의 저장 공간(SharedPreferences·localStorage)에만</strong> 저장되고 외부로 전송되지 않습니다. 진동은 게임 중 신호를 알려 주는 데만 쓰고 앱 설정에서 끌 수 있습니다. 앱을 삭제하거나 앱 안의 기록 전체 지우기 기능을 이용하면 저장된 기록이 함께 지워집니다.</p>
+        <p>두 사람이 한 폰을 함께 쓰는 오프라인 게임 기능과 날짜 계산기를 제외한 기록 정리 등 유틸리티·계산 기능은 <strong>개인정보를 전혀 수집하지 않으며 인터넷 권한을 사용하지 않습니다.</strong> 게임 설정(테마·판 수·벌칙)과 전적(승수, 가장 빠른 반응, 속임수에 걸린 횟수, 최근 경기), 계산·정리 기록과 앱 설정은 <strong>기기 안의 저장 공간(SharedPreferences·localStorage)에만</strong> 저장되고 외부로 전송되지 않습니다. 진동은 게임 중 신호를 알려 주는 데만 쓰고 앱 설정에서 끌 수 있습니다. 앱을 삭제하거나 앱 안의 기록 전체 지우기 기능을 이용하면 저장된 기록이 함께 지워집니다.</p>
       </div>
     </details>
+
+    <h3 id="ko-date-calculator">올인원 날짜 계산기 (com.cozypick.datecalculator)</h3>
+    <p class="note">이 안내는 날짜 계산기에 한해 위 공통 문구보다 우선 적용됩니다. 개정일: <time datetime="2026-12-21">2026-12-21</time>.</p>
+    <p>회원가입과 로그인 없이 사용할 수 있습니다. 입력한 날짜와 생년월일은 앱에서 계산하고, 사용자가 저장한 기념일 이름·날짜·반복 여부는 앱의 기기 저장공간에 저장됩니다. 운영자에게 이러한 입력값이나 기념일을 자동으로 보내지 않습니다.</p>
+    <p>앱에 인터넷 권한(INTERNET)이 선언되어 있지만 기본 계산은 인터넷 없이 동작합니다. 개인정보처리방침이나 병무청 안내 링크를 사용자가 누르면 외부 브라우저에서 해당 페이지가 열립니다. 외부 사이트의 접속 기록은 사이트와 브라우저의 정책을 따릅니다.</p>
+    <p>캘린더 내보내기를 사용하면 일정 이름·날짜 등 내보낸 일정이 .ics 파일에 포함됩니다. 파일은 사용자가 선택한 캘린더·공유 앱 또는 저장 위치로 전달되며, 운영자는 받지 않습니다. Android 백업이 허용되어 있어, 기기와 계정의 백업 설정에 따라 앱 데이터가 시스템 백업에 포함되거나 새 기기로 이전될 수 있습니다. 운영자가 백업 사본을 받지는 않습니다.</p>
+    <p>기념일은 앱에서 삭제하거나 휴대전화 설정에서 앱 데이터를 지울 수 있습니다. 이미 내보낸 파일, 가져온 일정, 시스템 백업 사본은 각 저장 위치·캘린더·시스템 설정에서 별도로 관리해야 합니다.</p>
 
     <details class="fold">
       <summary>
@@ -631,7 +638,7 @@
 
   <section aria-labelledby="en-sum">
     <h2 id="en-sum"><span class="n">Summary</span> At a glance</h2>
-    <p class="lead-line">These apps do not collect personal information. Everything you create stays on your device.</p>
+    <p class="lead-line">These apps do not collect personal information. What you create is processed on your device. See the <a href="#en-date-calculator">separate notice for All-in-One Date Calculator</a> for system backup and file export.</p>
     <div class="cards">
       <div class="card">
         <span class="t">No account, no sign-in</span>
@@ -736,9 +743,18 @@
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
       </summary>
       <div class="fold-body">
-        <p>Offline game features for two people sharing one phone, and utility and calculation features such as date calculations and record keeping, <strong>collect no personal information and do not use the Internet permission.</strong> Game settings (theme, number of rounds, penalty) and records (wins, fastest reaction, number of fake-out traps, recent matches), calculation and record entries and app settings are stored <strong>only in the device's storage (SharedPreferences, localStorage)</strong> and are never transmitted. Vibration is used only to signal a round and can be turned off in the app's settings. Deleting the app or using the clear-all-records option in the app removes the stored records.</p>
+        <p>Offline game features for two people sharing one phone, and utility and calculation features such as record keeping (except the All-in-One Date Calculator), <strong>collect no personal information and do not use the Internet permission.</strong> Game settings (theme, number of rounds, penalty) and records (wins, fastest reaction, number of fake-out traps, recent matches), calculation and record entries and app settings are stored <strong>only in the device's storage (SharedPreferences, localStorage)</strong> and are never transmitted. Vibration is used only to signal a round and can be turned off in the app's settings. Deleting the app or using the clear-all-records option in the app removes the stored records.</p>
       </div>
     </details>
+
+    <h3 id="en-date-calculator">All-in-One Date Calculator (com.cozypick.datecalculator)</h3>
+    <p class="note">For this app only, this section takes precedence over the general wording above. Revised <time datetime="2026-12-21">2026-12-21</time>.</p>
+    <p>No account or sign-in is required. Dates and birth dates entered for calculations are processed in the app. Saved anniversary names, dates and repeat settings are stored on the device. The app does not automatically send this information to the developer.</p>
+    <p>The app declares the INTERNET permission, but its core calculators work offline. Tapping a privacy policy or Military Manpower Administration link opens the page in an external browser. Any browsing records are governed by the browser and website policies.</p>
+    <p>If you export to a calendar, the selected event details, such as its name and date, are written to an .ics file and handed to the calendar app, sharing app or storage location you choose. The developer does not receive the file. Android backup is enabled for the app. Depending on your device and account settings, Android may include app data in a system backup or transfer it to a new device. The developer does not receive that backup.</p>
+    <p>You can delete anniversaries in the app or clear app data in Android settings. Manage any exported files, imported events or system backups separately in their respective storage locations, calendar apps or system settings.</p>
+
+
 
     <details class="fold">
       <summary>
